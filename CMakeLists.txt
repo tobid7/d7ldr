@@ -19,7 +19,7 @@ execute_process(
 )
 
 # Set Project
-project(d7ldr LANGUAGES C CXX VERSION 1.0.0)
+project(d7ldr LANGUAGES C CXX VERSION 1.0.1)
 
 # Enable Compile Command Export
 set(CMAKE_EXPORT_COMPILE_COMMANDS ON)

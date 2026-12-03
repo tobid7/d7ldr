@@ -17,8 +17,10 @@ void RosalinaLdr::LoadFile(const std::string& path,
     res = path.substr(5, path.length() - 5);
   }
   this->ArgBufferInit();
-  // Using default path with sdmc here
-  this->ArgBufferAdd(path);
+  if (args.empty() || args[0].compare(path) != 0) {
+    // Using default path with sdmc here
+    this->ArgBufferAdd(path);
+  }
   for (const auto& it : args) {
     this->ArgBufferAdd(it);
   }
